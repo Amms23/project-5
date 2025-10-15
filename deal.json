@@ -1,0 +1,44 @@
+{
+  "sale": {
+    "bigdeals": [
+      {
+        "name": "RAMEEN <br> deal",
+        "price": "RS: 999",
+        "image": "./assests/ramen deal.jpg",
+        "include": "RAMEEN + RICE",
+        "C_id":1
+
+      },
+      {
+        "name": "BURGER <br> deal",
+        "price": "RS: 999",
+        "image": "./assests/deal burger.jpg",
+        "include": "NUGGETS + FRIES"
+      },
+      {
+        "name": "CHOWMEIN <br> deal",
+        "price": "RS: 999",
+        "image": "./assests/chwmen deal.jpg",
+        "include": "CHOWMEEN + RICE + TOPOKI"
+      },
+      {
+        "name": "NUGGETS <br> deal",
+        "price": "RS: 999",
+        "image": "./assests/ngts  dea;.jpg",
+        "include": "NUGGETS + FRIES"
+      },
+      {
+        "name": "HOT WINGS <br> deal",
+        "price": "RS: 999",
+        "image": "./assests/wings deals.jpg",
+        "include": "NUGGETS + FRIES"
+      },
+      {
+        "name": "CHOWMEIN <br> deal",
+        "price": "RS: 999",
+        "image": "./assests/chwmen deal.jpg",
+        "include": "CHOWMEEN + RICE + TOPOKI"
+      }
+    ]
+  }
+}

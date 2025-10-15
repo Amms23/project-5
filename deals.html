@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  }
+
+  .font {
+    font-family: cursive;
+    font-size: 3rem;
+    text-decoration: underline 10px rgba(113, 52, 62, 0.21);
+  }
+
+  .navbar {
+    background-color: #de919174 ;
+  }
+
+  .nav-link {
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  .navbar-toggler {
+    border: none;
+  }
+
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  }
+
+  button a {
+    color: aliceblue;
+    text-decoration: none;
+  }
+
+  .card {
+    transition: .3s;
+    background-color: #80000032;
+    border: 2px solid maroon;
+  }
+
+  body {
+    background-color: rgba(255, 228, 196, 0.807);
+  }
+
+  .card:hover {
+    scale: 1.05;
+    box-shadow: 1.5px 1.5px 1.5px 1.5px rgba(128, 128, 128, 0.708);
+  }
+
+  .btnn {
+    border: 0.001px solid #800000;
+    border-radius: 2px;
+    padding: 5px;
+  }
+
+  .btnn:hover {
+    color: maroon;
+  }
+
+  .banner {
+    border: 5px solid rgba(255, 255, 255, 0.586);
+  }
+
+  h1.heading {
+    color: maroon;
+  }
+
+  .logo {
+    height: 60px !important;
+    width: 86px !important;
+  }
+
+  /* ✅ Responsive images inside cards */
+  .card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+</style>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-danger text-light p-2">
+    <div class="container-fluid">
+      <!-- Logo -->
+      <a href="./home.html" class="navbar-brand text-light fw-bold" style="font-size: 2rem;">
+        <img src="./assests/lgo.png" alt="Logo" width="50" class="me-2">
+      </a>
+
+      <!-- Toggler Button -->
+      <button class="navbar-toggler text-light" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item"><a href="./home.html" class="nav-link text-light">HOME</a></li>
+          <li class="nav-item"><a href="./special.html" class="nav-link text-light">SPECIAL DISHES</a></li>
+          <li class="nav-item"><a href="./deals.html" class="nav-link text-light">DEALS</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-light">ABOUT US</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-light">CONTACT US</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section class="secbanner">
+    <div class="banner mt-3">
+      <img src="./assests/banner.jpg" alt="" class="img-fluid w-100">
+    </div>
+  </section>
+  <div class="container">
+  
+  <hr>
+  
+  <!-- ✅ Deals Section -->
+  <h1 class="font text-center mt-3 mb-5 fw-bold text-danger">SUMMER DEALS 🎉🎉</h1>
+  <div class="row g-4 justify-content-center best-deals px-3">
+    <!-- JS will insert deals here, each deal should be wrapped in -->
+    <!-- <div class="col-12 col-sm-6 col-md-4 col-lg-3"> ...card... </div> -->
+  </div>
+</div>
+  
+  <script src="./deals.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+  crossorigin="anonymous"></script>
+</body>
+
+</html>
